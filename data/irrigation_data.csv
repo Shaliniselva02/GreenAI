@@ -1,0 +1,8 @@
+method,efficiency_factor
+Flood,0.5
+Drip,1.0
+Sprinkler,0.8
+Rainfed,0.9
+Center Pivot,0.7
+Subsurface Drip,0.95
+Manual,0.4
